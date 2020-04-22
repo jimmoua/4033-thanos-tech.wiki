@@ -28,6 +28,14 @@ If a todo is bold, make sure to consult with a backend developer before tackling
   - [ ] Table for meeting history
   - [ ] ***Table for transaction history***
   - [ ] ***Courses table with tutor***
+- [ ] Register page backend (store into MySql DB)
+  - [x] Register student
+  - [ ] Register tutor
+  - [ ] Register parent
+- [ ] Login page backend (verify from MySql DB && change session details)
+  - [x] Login student
+  - [ ] Login tutor
+  - [ ] Login parent
 
 # Documentation
 From the presention slides:
