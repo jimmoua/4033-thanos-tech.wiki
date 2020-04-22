@@ -19,7 +19,7 @@ As the project continues to go on, todos will be added on here.
 
 # Backend status
 If a todo is bold, make sure to consult with a backend developer before tackling it.
-- [ ] Redis AWS Server (cache + client session)
+- [ ] Redis AWS Server (cache + client session) -- Jim
 - [x] MySql AWS Server
   - [x] Table for student
   - [x] Table for tutor
